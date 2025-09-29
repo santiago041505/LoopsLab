@@ -62,11 +62,16 @@ public class LoopsLab {
                 System.out.println("Even and Odd Numbers");
                 System.out.println("Enter a Number");
                 int D = input.nextInt();
-                for (int d=1; d<=D; d=d+1) {
-                   System.out.println("Even:"+d);
+                for (int d=1; d<=D; d++) {
+                   if (d%2==0){
+                       System.out.println("Even:"+d);
+                   }
                 }
-                for (int e=1; e<=D;e=e+2){
-                    System.out.println("Odd:"+e);
+                for (int e=1; e<=D;e++){
+                    if (e%2!=0){
+                        System.out.println("Odd:"+e);
+                    }
+                    
                 }
                 break;
             case 5:
